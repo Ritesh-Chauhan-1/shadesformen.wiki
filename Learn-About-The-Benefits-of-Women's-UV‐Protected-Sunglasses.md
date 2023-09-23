@@ -1,4 +1,4 @@
-Women's sunglasses come in a wide variety of designs, from stylish clubmasters to classy wayfarers. These sunglasses show themselves to be highly adaptable, looking as at home at formal gatherings like weddings as they do at laid-back get-togethers by the pool. [Women's sunglasses](https://woggles.in) put eye health above all else, thanks to their polarized and UV-protected lenses, guaranteeing that protection and style coexist harmoniously.
+Women's sunglasses come in a wide variety of designs, from stylish clubmasters to classy wayfarers. These sunglasses show themselves to be highly adaptable, looking as at home at formal gatherings like weddings as they do at laid-back get-togethers by the pool. [Women's sunglasses](https://woggles.in/women/sunglasses) put eye health above all else, thanks to their polarized and UV-protected lenses, guaranteeing that protection and style coexist harmoniously.
 
 Learn About The Benefits of Women's UV-Protected Sunglasses
 
